@@ -1,10 +1,21 @@
-*.swp
-package-lock.json
-__pycache__
-.pytest_cache
-.venv
-*.egg-info
+# Python
+__pycache__/
+*.pyc
 
-# CDK asset staging directory
-.cdk.staging
-cdk.out
+# CDK context info
+cdk.out/
+cdk.context.json
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# macOS / Linux temp files
+.DS_Store
+
+# Lambda dependencies (will be rebuilt)
+lambda_src/PIL/
+lambda_src/*.dist-info/
+lambda_src/*.so
+lambda_src/*_libs/
